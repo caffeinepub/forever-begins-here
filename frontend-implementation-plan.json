@@ -1,0 +1,162 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Romantic Surprise Website with Story Carousel",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create landing page with centered gift button and animated transition to reveal page",
+      "acceptanceCriteria": [
+        "Landing page displays only the 'Click to open surprise 🎁' button centered on screen",
+        "Clicking the button transitions to the reveal page with a smooth animation",
+        "Background is soft and romantic (e.g., warm pinks, rose tones, subtle floral or bokeh effect)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LandingPage.tsx",
+          "operation": "create",
+          "description": "Create landing page component with centered gift button labeled 'Click to open surprise 🎁'. Use the generated romantic background image from frontend/public/assets/generated/romantic-bg.dim_1920x1080.png as the background. Include smooth transition animation when button is clicked to navigate to reveal page. Apply soft glow hover effect on button."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire LandingPage component into the app with state-based routing. Add state to track current page ('landing' or 'reveal') and render LandingPage or RevealPage accordingly. Initialize with 'landing' page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create reveal page with 'Forever Begins Here' heading and animated romantic background",
+      "acceptanceCriteria": [
+        "Heading 'Forever Begins Here' is displayed at the top of the reveal page in an elegant, romantic font",
+        "Background features soft romantic colors with subtle animated elements (hearts, petals, or bokeh)",
+        "The atmosphere is cohesive and romantic throughout the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RevealPage.tsx",
+          "operation": "create",
+          "description": "Create reveal page component with heading 'Forever Begins Here' at the top in elegant script/serif font. Use the generated romantic background image from frontend/public/assets/generated/romantic-bg.dim_1920x1080.png. Add CSS-based floating hearts or petals animation using keyframes to create dreamy atmosphere. This component will serve as the container for photo upload sections and the story carousel."
+        },
+        {
+          "path": "frontend/src/components/FloatingHearts.tsx",
+          "operation": "create",
+          "description": "Create animated floating hearts component using pure CSS animations with keyframes. Hearts should float upward and fade out in a loop. Use romantic pink/rose colors. This will be used within RevealPage for atmospheric effect."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add first photo upload section with 'Their Best Photo Together' heading and decorative frame display",
+      "acceptanceCriteria": [
+        "A labeled upload section with the heading 'Their Best Photo Together' is visible on the reveal page",
+        "Clicking the upload area opens a file picker for images",
+        "The selected photo is displayed in a decorative/romantic frame after selection",
+        "Upload area shows a placeholder with an icon when no photo is selected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PhotoUpload.tsx",
+          "operation": "create",
+          "description": "Create reusable photo upload component that accepts heading prop. Use FileReader API to read selected image and store as data URL in React state. Display placeholder with romantic icon when no photo selected. When photo is selected, display it overlaid with the decorative frame from frontend/public/assets/generated/photo-frame.dim_600x600.png. Include file input trigger styled as romantic upload area."
+        },
+        {
+          "path": "frontend/src/components/RevealPage.tsx",
+          "operation": "modify",
+          "description": "Add PhotoUpload component instance with heading 'Their Best Photo Together' below the main heading. Position it before the story carousel section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create animated story carousel with 3 illustrated scenes showing the couple's love story progression",
+      "acceptanceCriteria": [
+        "Carousel displays exactly 3 animated scenes in sequence",
+        "Scene 1 shows first meeting with blush animation on the boy character",
+        "Scene 2 shows a ring proposal and a comedic slap reaction with visual effects",
+        "Scene 3 shows a romantic proposal with a 'Yes!' response and celebratory confetti/hearts",
+        "Carousel auto-advances every 5 seconds",
+        "Manual prev/next navigation buttons are present and functional",
+        "Scene indicator dots show current position in the carousel",
+        "Transitions between scenes are smooth and animated"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/StoryCarousel.tsx",
+          "operation": "create",
+          "description": "Create carousel component with auto-advance (5 second interval) and manual prev/next controls. Display scene indicator dots showing current position. Include smooth slide/fade transitions between scenes. Manage current scene index in React state and implement navigation logic."
+        },
+        {
+          "path": "frontend/src/components/Scene1.tsx",
+          "operation": "create",
+          "description": "Create Scene 1 'First Meeting' component. Use background image frontend/public/assets/generated/scene1-bg.dim_800x500.png. Position character images: frontend/public/assets/generated/character-friend.dim_400x600.png (mutual friend), frontend/public/assets/generated/character-boy.dim_400x600.png (with CSS animation for blushing cheeks - red glow pulse), and frontend/public/assets/generated/character-girl.dim_400x600.png. Add floating heart bubbles around boy using CSS keyframe animations."
+        },
+        {
+          "path": "frontend/src/components/Scene2.tsx",
+          "operation": "create",
+          "description": "Create Scene 2 'The First Proposal' component. Use background image frontend/public/assets/generated/scene2-bg.dim_800x500.png. Position character images: frontend/public/assets/generated/character-boy.dim_400x600.png (holding ring from frontend/public/assets/generated/prop-ring.dim_200x200.png), frontend/public/assets/generated/character-girl.dim_400x600.png (with slap motion animation). Add comedic sparkles/stars effect around boy's head using CSS animations and SVG stars."
+        },
+        {
+          "path": "frontend/src/components/Scene3.tsx",
+          "operation": "create",
+          "description": "Create Scene 3 'The Romantic Proposal' component. Use background image frontend/public/assets/generated/scene3-bg.dim_800x500.png. Position character images: frontend/public/assets/generated/character-boy.dim_400x600.png (kneeling pose with ring), frontend/public/assets/generated/character-girl.dim_400x600.png (happy expression). Overlay confetti burst image frontend/public/assets/generated/confetti-burst.dim_600x400.png with burst animation. Add 'Yes!' text bubble with fade-in animation."
+        },
+        {
+          "path": "frontend/src/components/RevealPage.tsx",
+          "operation": "modify",
+          "description": "Add StoryCarousel component to RevealPage below the first photo upload section. Position it centrally with appropriate spacing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add second photo upload section with romantic caption below the carousel",
+      "acceptanceCriteria": [
+        "A photo upload section is present below the story carousel",
+        "The uploaded photo is displayed in a romantic decorative frame",
+        "The caption 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' is displayed below the photo in elegant typography",
+        "Upload placeholder is shown with a romantic icon when no photo is uploaded"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RevealPage.tsx",
+          "operation": "modify",
+          "description": "Add second PhotoUpload component instance below the StoryCarousel. Below this photo upload, add a caption section displaying 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' in elegant serif or script typography with romantic styling (rose/gold color, centered text)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply cohesive romantic visual theme across the entire website with animations and typography",
+      "acceptanceCriteria": [
+        "Color palette uses warm romantic tones: rose, blush, cream, soft gold",
+        "Headings use an elegant script or serif typeface",
+        "Interactive elements have soft glow or shimmer hover effects",
+        "Sections animate in with fade or float-up transitions on scroll/reveal",
+        "The visual theme is consistent across landing page and reveal page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global romantic color palette CSS variables (rose, blush, cream, soft gold). Import elegant Google Fonts (script font like 'Great Visor' or 'Parisienne' for headings, serif like 'Playfair Display' for body). Add global keyframe animations for fade-in, float-up entrance effects. Define utility classes for soft glow hover effects on interactive elements."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with romantic color palette (rose, blush, cream, gold shades). Configure font families for romantic script and serif fonts. Add animation utilities for entrance transitions."
+        },
+        {
+          "path": "frontend/src/components/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Apply romantic theme styling: use theme colors, add entrance fade-in animation to button, ensure button has soft glow hover effect from global styles."
+        },
+        {
+          "path": "frontend/src/components/RevealPage.tsx",
+          "operation": "modify",
+          "description": "Apply romantic theme styling: use script font for 'Forever Begins Here' heading, add float-up entrance animations to sections (photo uploads, carousel, caption) using intersection observer or CSS animation delays."
+        }
+      ]
+    }
+  ]
+}

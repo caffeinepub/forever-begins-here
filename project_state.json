@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A romantic surprise website. First page has a 'Click to open surprise' button. After clicking, it reveals a page titled 'Forever Begins Here' with: a 'Their best photo together' photo upload section, a soft romantic background, an animated carousel telling the couple's love story (three scenes: first meeting through a friend where the boy blushes, second meeting where he proposes with a ring and gets slapped, third romantic successful proposal), and a final photo upload section with a romantic caption about their love.",
+  "architectural_notes": [
+    "Single-page website with a surprise reveal interaction (button click transitions from landing to main content)",
+    "Romantic aesthetic with soft background, animations, and photo upload sections"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Soft romantic hero background with blush pink and warm rose bokeh lights, subtle floral petals, dreamy ethereal glow atmosphere (romantic-bg.dim_1920x1080.png)\n- Cute cartoon boy character with rosy red blushing cheeks, shy smile, in casual clothes, full body illustration on transparent background (character-boy.dim_400x600.png)\n- Cute cartoon girl character with long hair, happy expression, in casual clothes, full body illustration on transparent background (character-girl.dim_400x600.png)\n- Cute cartoon mutual friend character, waving and smiling, full body illustration on transparent background (character-friend.dim_400x600.png)\n- Cartoon diamond engagement ring with sparkles, isolated on transparent background (prop-ring.dim_200x200.png)\n- Scene 1 illustrated background: cozy park setting with soft greenery and warm sunlight (scene1-bg.dim_800x500.png)\n- Scene 2 illustrated background: simple indoor setting with neutral tones (scene2-bg.dim_800x500.png)\n- Scene 3 illustrated background: ultra-romantic rooftop setting with candles, rose petals, string lights, and a starry sky (scene3-bg.dim_800x500.png)\n- Decorative romantic photo frame with roses and gold border, transparent center cutout (photo-frame.dim_600x600.png)\n- Confetti and hearts burst illustration in rose, gold and pink colors on transparent background (confetti-burst.dim_600x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-page-with-a-centered-gift-emoji-button-labeled-click-to-open-surprise-the-page-should-have-a-soft-romantic-background-clicking-the-button-triggers-an-animated-transition-to-the-main-reveal-page",
+      "title": "Create a landing page with a centered gift emoji button labeled 'Click to open surprise 🎁'. The page should have a soft romantic background. Clicking the button triggers an animated transition to the main reveal page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-reveal-page-with-the-heading-forever-begins-here-displayed-prominently-at-the-top-and-a-soft-romantic-background-with-floating-hearts-or-petals-animation-using-css-or-canvas-to-create-a-dreamy-atmosphere-throughout-the-page",
+      "title": "Create the reveal page with the heading 'Forever Begins Here' displayed prominently at the top, and a soft romantic background with floating hearts or petals animation using CSS or canvas to create a dreamy atmosphere throughout the page.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-photo-upload-section-on-the-reveal-page-with-the-heading-their-best-photo-together-the-section-allows-users-to-select-and-display-a-photo-from-their-device-the-uploaded-image-should-be-displayed-in-a-decorative-frame-on-the-page-photo-state-should-be-stored-in-react-state-no-backend-persistence-needed",
+      "title": "Add a photo upload section on the reveal page with the heading 'Their Best Photo Together'. The section allows users to select and display a photo from their device. The uploaded image should be displayed in a decorative frame on the page. Photo state should be stored in React state (no backend persistence needed).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-animated-story-carousel-with-exactly-3-scenes-illustrating-the-couple-s-love-story-each-scene-should-use-illustrated-characters-expressive-animations-and-scene-appropriate-backgrounds-rendered-with-css-svg-or-react-three-fiber-the-3-scenes-are-scene-1-first-meeting-the-boy-and-girl-are-introduced-through-a-mutual-friend-the-boy-sees-the-girl-and-visibly-blushes-red-cheeks-shy-expression-heart-bubbles-scene-2-the-first-proposal-the-boy-nervously-presents-a-ring-the-girl-looks-surprised-and-slaps-him-comedic-effect-with-stars-sparkles-around-his-head-scene-3-the-romantic-proposal-a-beautiful-romantic-setting-with-candles-roses-the-boy-proposes-gracefully-the-girl-smiles-and-says-yes-confetti-and-hearts-burst-out-the-carousel-should-auto-advance-every-5-seconds-and-also-allow-manual-navigation-with-prev-next-controls",
+      "title": "Create an animated story carousel with exactly 3 scenes illustrating the couple's love story. Each scene should use illustrated characters, expressive animations, and scene-appropriate backgrounds rendered with CSS/SVG or React Three Fiber. The 3 scenes are: Scene 1 — 'First Meeting': The boy and girl are introduced through a mutual friend; the boy sees the girl and visibly blushes (red cheeks, shy expression, heart bubbles). Scene 2 — 'The First Proposal': The boy nervously presents a ring; the girl looks surprised and slaps him; comedic effect with stars/sparkles around his head. Scene 3 — 'The Romantic Proposal': A beautiful romantic setting with candles/roses; the boy proposes gracefully; the girl smiles and says 'Yes!'; confetti and hearts burst out. The carousel should auto-advance every 5 seconds and also allow manual navigation with prev/next controls.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-second-photo-upload-section-below-the-story-carousel-it-should-allow-uploading-one-photo-and-display-a-romantic-caption-below-the-uploaded-image-reading-you-both-are-perfect-together-your-love-inspires-everyone-around-you-wishing-you-endless-happiness-and-love-forever-the-caption-should-be-styled-in-an-elegant-romantic-typography-photo-state-should-be-stored-in-react-state",
+      "title": "Add a second photo upload section below the story carousel. It should allow uploading one photo and display a romantic caption below the uploaded image reading: 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' The caption should be styled in an elegant, romantic typography. Photo state should be stored in React state.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-soft-romantic-visual-theme-across-the-entire-website-warm-rose-blush-cream-color-palette-elegant-serif-or-script-fonts-for-headings-soft-glow-effects-on-interactive-elements-and-subtle-entrance-animations-fade-in-float-up-on-page-sections-as-they-come-into-view",
+      "title": "Apply a cohesive soft romantic visual theme across the entire website: warm rose/blush/cream color palette, elegant serif or script fonts for headings, soft glow effects on interactive elements, and subtle entrance animations (fade-in, float-up) on page sections as they come into view.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page with 'Click to open surprise' button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Reveal page titled 'Forever Begins Here' with soft romantic background",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Photo upload section with heading 'Their best photo together'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Animated carousel with 3-scene love story (first meeting/blush, ring proposal/slap, romantic successful proposal)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Second photo upload section with romantic caption about the couple",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Forever Begins Here",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

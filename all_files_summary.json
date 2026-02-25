@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Minimal Motoko actor with no methods, serving as an empty backend placeholder.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (landing page, reveal page, photo upload, story carousel) to their source files, components, and test IDs with confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, describing their roles in the romantic surprise web app.",
+  "frontend/index.css": "Tailwind base CSS file defining OKLCH-based design tokens for light and dark themes including colors, borders, and sidebar variables.",
+  "frontend/index.html": "HTML entry point titled 'Forever Begins Here' that mounts the React app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component managing navigation between 'landing' and 'reveal' pages with an 800ms opacity fade transition.",
+  "frontend/src/components/FloatingHearts.tsx": "Renders a configurable number of floating heart characters with staggered CSS custom property animations for a romantic atmospheric effect.",
+  "frontend/src/components/LandingPage.tsx": "Landing page component featuring animated falling petals, floating hearts, and a glowing gift button that triggers the reveal transition after a short delay.",
+  "frontend/src/components/PhotoUpload.tsx": "Photo upload component using FileReader to display a locally selected image inside a decorative frame, with placeholder icons and an optional romantic caption.",
+  "frontend/src/components/RevealPage.tsx": "Main reveal page assembling the romantic background image, floating hearts, 'Forever Begins Here' header, two PhotoUpload sections, a StoryCarousel, and a branded footer.",
+  "frontend/src/components/Scene1.tsx": "Animated carousel scene depicting the couple's first meeting, with three illustrated characters, speech bubbles, blush effects, and floating heart bubbles triggered on activation.",
+  "frontend/src/components/Scene2.tsx": "Renders the second story scene ('The Bold Move') with a two-phase animation: a boy proposing with a ring, then a slap reaction with stars and updated speech bubbles.",
+  "frontend/src/components/Scene3.tsx": "Renders the third story scene ('The Perfect Moment') with a two-phase animation: a boy kneeling with a ring, then a 'YES' celebration with confetti and floating hearts.",
+  "frontend/src/components/StoryCarousel.tsx": "A carousel component that cycles through three story scenes with auto-advance every 5 seconds, directional slide animations, and dot/button navigation controls.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, and invalidates dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and hook, managing AuthClient creation, login/logout flow, and persisting identity across page reloads.",
+  "frontend/src/index.css": "Global stylesheet defining a romantic OKLCH color system with light/dark tokens, Tailwind imports, and shared keyframe animations (floatUp, petalFall, etc.).",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for a romantic-themed frontend, extending the default theme with custom fonts (Great Vibes, Playfair Display, Lato), oklch-based color tokens (rose, blush, gold, petal, etc.), custom shadows, border radii, and keyframe animations like float-in and pulse-glow.",
+  "project_state.json": "Tracks the project state (version 3) for a romantic surprise website featuring a landing page button reveal, a 'Forever Begins Here' page with animated love-story carousel, photo upload sections, and lists required images, existing features, and architectural notes."
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-landing-page-with-a-centered-gift-emoji-button-labeled-click-to-open-surprise-the-page-should-have-a-soft-romantic-background-clicking-the-button-triggers-an-animated-transition-to-the-main-reveal-page",
+      "featureTitle": "Create a landing page with a centered gift emoji button labeled 'Click to open surprise 🎁'. The page should have a soft romantic background. Clicking the button triggers an animated transition to the main reveal page.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/LandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-reveal-page-with-the-heading-forever-begins-here-displayed-prominently-at-the-top-and-a-soft-romantic-background-with-floating-hearts-or-petals-animation-using-css-or-canvas-to-create-a-dreamy-atmosphere-throughout-the-page",
+      "featureTitle": "Create the reveal page with the heading 'Forever Begins Here' displayed prominently at the top, and a soft romantic background with floating hearts or petals animation using CSS or canvas to create a dreamy atmosphere throughout the page.",
+      "files": [
+        "frontend/src/components/FloatingHearts.tsx",
+        "frontend/src/components/RevealPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-photo-upload-section-on-the-reveal-page-with-the-heading-their-best-photo-together-the-section-allows-users-to-select-and-display-a-photo-from-their-device-the-uploaded-image-should-be-displayed-in-a-decorative-frame-on-the-page-photo-state-should-be-stored-in-react-state-no-backend-persistence-needed",
+      "featureTitle": "Add a photo upload section on the reveal page with the heading 'Their Best Photo Together'. The section allows users to select and display a photo from their device. The uploaded image should be displayed in a decorative frame on the page. Photo state should be stored in React state (no backend persistence needed).",
+      "files": [
+        "frontend/src/components/PhotoUpload.tsx",
+        "frontend/src/components/RevealPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-animated-story-carousel-with-exactly-3-scenes-illustrating-the-couple-s-love-story-each-scene-should-use-illustrated-characters-expressive-animations-and-scene-appropriate-backgrounds-rendered-with-css-svg-or-react-three-fiber-the-3-scenes-are-scene-1-first-meeting-the-boy-and-girl-are-introduced-through-a-mutual-friend-the-boy-sees-the-girl-and-visibly-blushes-red-cheeks-shy-expression-heart-bubbles-scene-2-the-first-proposal-the-boy-nervously-presents-a-ring-the-girl-looks-surprised-and-slaps-him-comedic-effect-with-stars-sparkles-around-his-head-scene-3-the-romantic-proposal-a-beautiful-romantic-setting-with-candles-roses-the-boy-proposes-gracefully-the-girl-smiles-and-says-yes-confetti-and-hearts-burst-out-the-carousel-should-auto-advance-every-5-seconds-and-also-allow-manual-navigation-with-prev-next-controls",
+      "featureTitle": "Create an animated story carousel with exactly 3 scenes illustrating the couple's love story. Each scene should use illustrated characters, expressive animations, and scene-appropriate backgrounds rendered with CSS/SVG or React Three Fiber. The 3 scenes are: Scene 1 — 'First Meeting': The boy and girl are introduced through a mutual friend; the boy sees the girl and visibly blushes (red cheeks, shy expression, heart bubbles). Scene 2 — 'The First Proposal': The boy nervously presents a ring; the girl looks surprised and slaps him; comedic effect with stars/sparkles around his head. Scene 3 — 'The Romantic Proposal': A beautiful romantic setting with candles/roses; the boy proposes gracefully; the girl smiles and says 'Yes!'; confetti and hearts burst out. The carousel should auto-advance every 5 seconds and also allow manual navigation with prev/next controls.",
+      "files": [
+        "frontend/src/components/RevealPage.tsx",
+        "frontend/src/components/Scene1.tsx",
+        "frontend/src/components/Scene2.tsx",
+        "frontend/src/components/Scene3.tsx",
+        "frontend/src/components/StoryCarousel.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-second-photo-upload-section-below-the-story-carousel-it-should-allow-uploading-one-photo-and-display-a-romantic-caption-below-the-uploaded-image-reading-you-both-are-perfect-together-your-love-inspires-everyone-around-you-wishing-you-endless-happiness-and-love-forever-the-caption-should-be-styled-in-an-elegant-romantic-typography-photo-state-should-be-stored-in-react-state",
+      "featureTitle": "Add a second photo upload section below the story carousel. It should allow uploading one photo and display a romantic caption below the uploaded image reading: 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' The caption should be styled in an elegant, romantic typography. Photo state should be stored in React state.",
+      "files": [
+        "frontend/src/components/RevealPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-soft-romantic-visual-theme-across-the-entire-website-warm-rose-blush-cream-color-palette-elegant-serif-or-script-fonts-for-headings-soft-glow-effects-on-interactive-elements-and-subtle-entrance-animations-fade-in-float-up-on-page-sections-as-they-come-into-view",
+      "featureTitle": "Apply a cohesive soft romantic visual theme across the entire website: warm rose/blush/cream color palette, elegant serif or script fonts for headings, soft glow effects on interactive elements, and subtle entrance animations (fade-in, float-up) on page sections as they come into view.",
+      "files": [
+        "frontend/src/components/LandingPage.tsx",
+        "frontend/src/components/RevealPage.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

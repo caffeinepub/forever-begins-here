@@ -1,0 +1,156 @@
+{
+  "kind": "build_request",
+  "title": "Romantic Surprise Website with Story Carousel",
+  "projectName": "Forever Begins Here",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a landing page with a centered gift emoji button labeled 'Click to open surprise 🎁'. The page should have a soft romantic background. Clicking the button triggers an animated transition to the main reveal page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "first page should be 'Click to open surprise' button 🎁 after clicking the button 'Forever Begins Here'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page displays only the 'Click to open surprise 🎁' button centered on screen",
+        "Clicking the button transitions to the reveal page with a smooth animation",
+        "Background is soft and romantic (e.g., warm pinks, rose tones, subtle floral or bokeh effect)"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create the reveal page with the heading 'Forever Begins Here' displayed prominently at the top, and a soft romantic background with floating hearts or petals animation using CSS or canvas to create a dreamy atmosphere throughout the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "after clicking the button 'Forever Begins Here'",
+          "Soft romantic background"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Heading 'Forever Begins Here' is displayed at the top of the reveal page in an elegant, romantic font",
+        "Background features soft romantic colors with subtle animated elements (hearts, petals, or bokeh)",
+        "The atmosphere is cohesive and romantic throughout the page"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a photo upload section on the reveal page with the heading 'Their Best Photo Together'. The section allows users to select and display a photo from their device. The uploaded image should be displayed in a decorative frame on the page. Photo state should be stored in React state (no backend persistence needed).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "'Their best photo together' updloade section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A labeled upload section with the heading 'Their Best Photo Together' is visible on the reveal page",
+        "Clicking the upload area opens a file picker for images",
+        "The selected photo is displayed in a decorative/romantic frame after selection",
+        "Upload area shows a placeholder with an icon when no photo is selected"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an animated story carousel with exactly 3 scenes illustrating the couple's love story. Each scene should use illustrated characters, expressive animations, and scene-appropriate backgrounds rendered with CSS/SVG or React Three Fiber. The 3 scenes are: Scene 1 — 'First Meeting': The boy and girl are introduced through a mutual friend; the boy sees the girl and visibly blushes (red cheeks, shy expression, heart bubbles). Scene 2 — 'The First Proposal': The boy nervously presents a ring; the girl looks surprised and slaps him; comedic effect with stars/sparkles around his head. Scene 3 — 'The Romantic Proposal': A beautiful romantic setting with candles/roses; the boy proposes gracefully; the girl smiles and says 'Yes!'; confetti and hearts burst out. The carousel should auto-advance every 5 seconds and also allow manual navigation with prev/next controls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a animation crausauel of their meeting",
+          "first time they meet through a frd and the boy likes that girl anf felt blush",
+          "seconf meetiong he purposed that girl with a ring and she slap him",
+          "after some time he purpose her in very romatic way then she said yes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Carousel displays exactly 3 animated scenes in sequence",
+        "Scene 1 shows first meeting with blush animation on the boy character",
+        "Scene 2 shows a ring proposal and a comedic slap reaction with visual effects",
+        "Scene 3 shows a romantic proposal with a 'Yes!' response and celebratory confetti/hearts",
+        "Carousel auto-advances every 5 seconds",
+        "Manual prev/next navigation buttons are present and functional",
+        "Scene indicator dots show current position in the carousel",
+        "Transitions between scenes are smooth and animated"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a second photo upload section below the story carousel. It should allow uploading one photo and display a romantic caption below the uploaded image reading: 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' The caption should be styled in an elegant, romantic typography. Photo state should be stored in React state.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "give a one photo updload secction with the caption 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A photo upload section is present below the story carousel",
+        "The uploaded photo is displayed in a romantic decorative frame",
+        "The caption 'You both are perfect together. Your love inspires everyone around you. Wishing you endless happiness and love forever.' is displayed below the photo in elegant typography",
+        "Upload placeholder is shown with a romantic icon when no photo is uploaded"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a cohesive soft romantic visual theme across the entire website: warm rose/blush/cream color palette, elegant serif or script fonts for headings, soft glow effects on interactive elements, and subtle entrance animations (fade-in, float-up) on page sections as they come into view.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Soft romantic background"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette uses warm romantic tones: rose, blush, cream, soft gold",
+        "Headings use an elegant script or serif typeface",
+        "Interactive elements have soft glow or shimmer hover effects",
+        "Sections animate in with fade or float-up transitions on scroll/reveal",
+        "The visual theme is consistent across landing page and reveal page"
+      ]
+    }
+  ],
+  "constraints": [
+    "All photo uploads must use browser FileReader API and React state only — no backend storage",
+    "All animations must be implemented in pure CSS, SVG, or React/JS — no video files",
+    "The app must be a single-page application with React state managing page transitions"
+  ],
+  "nonGoals": [
+    "User authentication or accounts",
+    "Saving uploaded photos to a backend or database",
+    "Social sharing features",
+    "Music or audio playback",
+    "Mobile app version"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Soft romantic hero background with blush pink and warm rose bokeh lights, subtle floral petals, dreamy ethereal glow atmosphere (romantic-bg.dim_1920x1080.png)",
+      "Cute cartoon boy character with rosy red blushing cheeks, shy smile, in casual clothes, full body illustration on transparent background (character-boy.dim_400x600.png)",
+      "Cute cartoon girl character with long hair, happy expression, in casual clothes, full body illustration on transparent background (character-girl.dim_400x600.png)",
+      "Cute cartoon mutual friend character, waving and smiling, full body illustration on transparent background (character-friend.dim_400x600.png)",
+      "Cartoon diamond engagement ring with sparkles, isolated on transparent background (prop-ring.dim_200x200.png)",
+      "Scene 1 illustrated background: cozy park setting with soft greenery and warm sunlight (scene1-bg.dim_800x500.png)",
+      "Scene 2 illustrated background: simple indoor setting with neutral tones (scene2-bg.dim_800x500.png)",
+      "Scene 3 illustrated background: ultra-romantic rooftop setting with candles, rose petals, string lights, and a starry sky (scene3-bg.dim_800x500.png)",
+      "Decorative romantic photo frame with roses and gold border, transparent center cutout (photo-frame.dim_600x600.png)",
+      "Confetti and hearts burst illustration in rose, gold and pink colors on transparent background (confetti-burst.dim_600x400.png)"
+    ],
+    "edits": []
+  }
+}

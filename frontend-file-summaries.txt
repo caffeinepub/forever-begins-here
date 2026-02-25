@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Root app component managing page state ('landing' vs 'reveal') with smooth opacity transition animation between the two pages.",
+  "frontend/src/components/LandingPage.tsx": "Landing page with animated falling petals, floating hearts background, and a glowing pulsing gift button that triggers the reveal transition.",
+  "frontend/src/components/FloatingHearts.tsx": "Reusable floating hearts animation component that renders hearts rising upward with staggered delays for atmospheric effect on the reveal page.",
+  "frontend/src/components/PhotoUpload.tsx": "Reusable photo upload component using FileReader API with decorative frame overlay, placeholder state with romantic icons, and optional romantic caption display.",
+  "frontend/src/components/Scene1.tsx": "Animated carousel scene showing the first meeting — three characters (friend, girl, boy) with blush animation, heart bubbles, and speech bubbles.",
+  "frontend/src/components/Scene2.tsx": "Animated carousel scene showing the first proposal — boy presents ring, girl slaps him with comedic star/sparkle effects and phase-based animation.",
+  "frontend/src/components/Scene3.tsx": "Animated carousel scene showing the romantic successful proposal — boy kneels with glowing ring, girl says YES with confetti burst and floating hearts celebration.",
+  "frontend/src/components/StoryCarousel.tsx": "Auto-advancing (5s) story carousel with prev/next navigation, dot indicators, smooth slide transitions, and three love story scenes.",
+  "frontend/src/components/RevealPage.tsx": "Main reveal page with romantic background image, floating hearts, 'Forever Begins Here' script heading, two photo upload sections, story carousel, and branded footer.",
+  "frontend/src/index.css": "Complete romantic design system with OKLCH color tokens, Google Fonts (Great Vibes, Playfair Display, Lato), and all CSS keyframe animations for the entire app.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with romantic font families (script, serif), custom color tokens (rose, blush, cream, gold), and animation utilities."
+}
